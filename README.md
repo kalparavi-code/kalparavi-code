@@ -5,8 +5,9 @@
 </p>
 
 ## 📌 About Me
-- 💡 Computer Science student based in Bengaluru, India building full-stack web apps with **Python, Django, Flask, and MySQL**, and exploring **AI & GenAI** integrations.
-
+- 💻 Computer Science student based in Bengaluru, India building full-stack web apps with **Python, Django, Flask, and MySQL**, and exploring **AI & GenAI** integrations.
+- 📊 Aspiring **Data Analyst** skilled in **SQL (MySQL/DBMS), Power BI, and Excel**—open to both **Full-Stack** and **Data Analytics** opportunities.
+- 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kalparavi-code"><img src="https://www.gitskins.com/api/section/stats?username=kalparavi-code&theme=github-dark&mode=dark" alt="kalparavi-code's GitHub Stats" width="49%" /></a>
