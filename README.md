@@ -1,58 +1,35 @@
-<h1 align="center">Hey 👋 I'm Kalpana</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Kalpana</h1>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="480" alt="Girl coding animation" />
+  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Girl coding banner" width="100%" />
 </p>
 
----
+## 📌 About Me
+- 💡 Computer Science student based in Bengaluru, India building full-stack web apps with **Python, Django, Flask, and MySQL**, and exploring **AI & GenAI** integrations.
 
-### 🚀 About Me
-- 🎓 Computer Science student based in Bengaluru, India
-- 💻 Building full-stack web applications with **Python, Django, Flask, and MySQL**
-- 🤖 Exploring **AI & GenAI** integrations (including Gemini API)
-- 🛠️ Currently showcasing **[SmartOffice](https://github.com/kalparavi-code/SmartOffice)** and **[SRS_Gen-AI](https://github.com/kalparavi-code/SRS_Gen-AI)**
-
----
-
-### 📊 GitHub Stats & Streak
-
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kalparavi-code&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kalparavi-code"><img src="https://www.gitskins.com/api/section/stats?username=kalparavi-code&theme=github-dark&mode=dark" alt="kalparavi-code's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=kalparavi-code&theme=nightowl&hide_border=true&cache_seconds=86400" alt="kalparavi-code's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=kalparavi-code&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kalparavi-code&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://www.gitskins.com/api/section/stack?username=kalparavi-code&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=kalparavi-code&theme=github-dark&mode=dark" alt="Kalpana's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=kalparavi-code&theme=github-dark&mode=dark" alt="kalparavi-code's Activity Graph" />
 </p>
 
----
+## 🛠️ Languages & Tools
 
-### 🛠️ Languages & Tools
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="left">
-  <strong>Languages:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql" alt="Languages" />
-</p>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="left">
-  <strong>Frameworks & Backend:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=django,flask" alt="Frameworks" />
-</p>
-
-<p align="left">
-  <strong>Tools & Platforms:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,sqlite" alt="Tools" />
-</p>
-
----
-
-### 🔗 Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/kalpana-r-17b71b3a1" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:kalparavi2005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+> ## Backend
+<p align="center"><img src="
